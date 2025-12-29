@@ -1,5 +1,5 @@
 # convert image to C bitmap array  
-一个纯前端的图片取模程序，可将图片转换为C语言数组形式，用于单片机/arduino显示图片。 
+一个纯前端的图片取模程序，可将图片转换为C语言数组形式，用于单片机/arduino显示图片。
 
 ## 演示地址  
 [1602/2004 LCD 在线字符编辑器](https://arduino.me/a/1602-character-editor)  
