@@ -19,7 +19,6 @@
 | ![](https://github.com/coloz/image-to-bitmap-array/blob/master/src/assets/lm1.png?raw=true) | ![](https://github.com/coloz/image-to-bitmap-array/blob/master/src/assets/lm2.png?raw=true) | ![](https://github.com/coloz/image-to-bitmap-array/blob/master/src/assets/lm3.png?raw=true) |
 | ![](https://github.com/coloz/image-to-bitmap-array/blob/master/src/assets/qy1.png?raw=true) | ![](https://github.com/coloz/image-to-bitmap-array/blob/master/src/assets/qy2.png?raw=true) | ![](https://github.com/coloz/image-to-bitmap-array/blob/master/src/assets/qy3.png?raw=true) |
 
-抖动取模代码来自项目[canvas-floyd-steinberg-dither](https://github.com/tgiachett/canvas-floyd-steinberg-dither)  
 
 ## 更新  
 2017.2.8  取模软件好多，选择困难症又犯了，为了自救，所以自己做了个  
